@@ -1,0 +1,24 @@
+{
+  "name": "@bagandev/tabler-icons",
+  "version": "1.0.0",
+  "description": "Tabler Icons for Bagan SSG",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/baganjs/tabler-icons.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/baganjs/tabler-icons/issues"
+  },
+  "homepage": "https://github.com/baganjs/tabler-icons#readme",
+  "devDependencies": {
+    "@bagandev/types": "^1.0.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
